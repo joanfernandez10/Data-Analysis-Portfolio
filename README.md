@@ -76,7 +76,7 @@ In this section I will list data analytics projects briefly describing the techn
 
 **Results:** The analysis reproduced Table 1 of Rodrik (2008) almost exactly. Consistent with the original paper, the estimates show a positive relationship between currency undervaluation and economic growth, which is stronger for developing countries. Having validated the methodology, the next step is to apply it to a more recent dataset.
 
-You can consult Rodrik's original paper [here.]([https://github.com/joanfernandez10/Porfolio-Projects/blob/main/DANI%20RODRIK%20%20The%20Real%20Exchange%20Rate%20and%20Economic%20Growth-%202008.pdf](https://github.com/joanfernandez10/Files/blob/main/2008b_bpea_rodrik.pdf))
+You can consult Rodrik's original paper [here.](https://github.com/joanfernandez10/Files/blob/main/2008b_bpea_rodrik.pdf)
 
 ### Long-Term Trends in Registered Employment in Argentina
 
